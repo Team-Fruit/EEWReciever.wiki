@@ -1,4 +1,3 @@
-## EEWReciever 緊急地震速報(Twitter)セットアップガイド
 EEWRecieverでは、緊急地震速報(以下EEW)の受信にTwitterを利用しています。  
 その為、EEWを受信するにはTwitterとの連携が必要です。  
 ここでは、Minecraft内でTwitterと連携するためのSetup方法を説明します。  
