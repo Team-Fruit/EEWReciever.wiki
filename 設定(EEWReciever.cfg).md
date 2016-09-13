@@ -1,6 +1,6 @@
 Configファイルは`/config/EEWReciever/EEWReciever.cfg`に生成されます。
 
-#### デフォルト設定
+#### デフォルト設定と解説
 >     # Enabling this, it'll be force mode. falseにするとEEW警報(一般向け)のみ受信します。
 >     B:forceLevel=true
 
