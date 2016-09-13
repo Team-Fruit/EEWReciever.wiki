@@ -1,0 +1,1 @@
+Configファイルは`/config/EEWReciever/EEWReciever.cfg`に生成されます。
